@@ -341,78 +341,10 @@ footer{background:#1a1a2e;color:#aaa;text-align:center;padding:25px;font-size:.8
 </div>
 </section>
 
-<section id="qr" class="qr-section">
-<div class="container">
-<h2>QR-код для быстрого перехода</h2>
-<p style="margin-bottom:20px;color:#666">Отсканируйте QR-код камерой телефона — откроется эта информационная страница</p>
-<canvas id="qr-canvas" width="256" height="256" style="border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,.15)"></canvas>
-</div>
-</section>
-
 <footer>
 <p>© 2026 Информационная страница · ПАО «КАМАЗ» · г. Набережные Челны, Республика Татарстан</p>
 <p style="margin-top:5px;font-size:.75em;opacity:.6">Данный материал создан в ознакомительных целях · Все торговые марки принадлежат правообладателям</p>
 </footer>
 
-<script src="qr_lib.js"></script>
-<script type="text/javascript">
-(function(){
-    var canvas = document.getElementById('qr-canvas');
-    if (!canvas) return;
-    var ctx = canvas.getContext('2d');
-    
-    try {
-        // Generate real QR code using qrcode-generator library
-        var qr = new QRCode(0, 'L');  // auto detect type, low error correction level
-        qr.addData('https://kamaz-info.netlify.app');
-        qr.make();
-        
-        var count = qr.getModuleCount();
-        var cellSize = Math.floor(256 / (count + 8));
-        var totalSize = cellSize * (count + 8);
-        canvas.width = totalSize;
-        canvas.height = totalSize;
-        
-        ctx.fillStyle = '#ffffff';
-        ctx.fillRect(0, 0, totalSize, totalSize);
-        ctx.fillStyle = '#003DA5';
-        
-        for (var row = 0; row < count; row++) {
-            for (var col = 0; col < count; col++) {
-                if (qr.isDark(row, col)) {
-                    ctx.fillRect((col + 4) * cellSize, (row + 4) * cellSize, cellSize, cellSize);
-                }
-            }
-        }
-        
-        // Add small KAMAZ logo in center on top of QR
-        var cx = totalSize/2, cy = totalSize/2;
-        ctx.fillStyle = '#fff';
-        ctx.fillRect(cx-35, cy-18, 70, 36);
-        ctx.font = 'bold 14px Arial';
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
-        ctx.fillStyle = '#E4002B';
-        ctx.fillText('K', cx, cy-3);
-        ctx.fillStyle = '#003DA5';
-        ctx.font = '8px Arial';
-        ctx.fillText('\u041a\u0410\u041c\u0410\u0417', cx, cy+10);
-    } catch(e) {
-        // Fallback pattern if QR generation fails
-        ctx.fillStyle='#fff';
-        ctx.fillRect(0,0,256,256);
-        ctx.fillStyle='#003DA5';
-        ctx.font='bold 14px Arial';
-        ctx.textAlign='center';
-        ctx.fillText('\u041a\u0410\u041c\u0410\u0417', 128, 100);
-        ctx.font='10px Arial';
-        ctx.fillText('\u041d\u0430\u0431. \u0427\u0435\u043b\u043d\u044b', 128, 125);
-        ctx.font='7px Arial';
-        ctx.fillText('Scan for info page', 128, 235);
-        for(var y=0;y<12;y++) for(var x=0;x<12;x++)
-            if((x+y*7)%3===0||!(x*y%2)) ctx.fillRect(60+x*12,140+y*12,11,11);
-    }
-})();
-</script>
 </body>
 </html>
