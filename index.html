@@ -3,348 +3,207 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>КАМАЗ — Набережные Челны | О заводе, истории, продукции</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;color:#333;line-height:1.7;background:#f4f6f9}
-header.hero{background:linear-gradient(135deg,#1a1a2e,#16213e,#003DA5);color:#fff;padding:60px 20px;text-align:center}
-.container{max-width:1100px;margin:0 auto;padding:0 20px}
-section{padding:50px 0;border-bottom:1px solid #ddd}
-section h2{font-size:2em;color:#003DA5;margin-bottom:20px;display:inline-block;position:relative}
-section h2::after{content:'';display:block;width:60px;height:4px;background:#E4002B;border-radius:2px;margin-top:8px}
-.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:25px;margin-top:30px}
-.card{background:#fff;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,.07);overflow:hidden;transition:transform .3s,box-shadow .3s}
-.card:hover{transform:translateY(-5px);box-shadow:0 10px 30px rgba(0,0,0,.12)}
-.card img{width:100%;height:200px;object-fit:cover}
-.card-body{padding:20px}
-.card-body h3{color:#003DA5;margin-bottom:10px;font-size:1.2em}
-.stat-bar{display:flex;justify-content:space-around;flex-wrap:wrap;gap:20px;margin-top:30px}
-.stat{text-align:center;flex:1;min-width:140px;padding:25px;background:#fff;border-radius:14px;box-shadow:0 2px 12px rgba(0,0,0,.06)}
-.stat .num{font-size:2.4em;font-weight:800;color:#E4002B}
-.stat .label{font-size:.9em;color:#666;margin-top:4px}
-.timeline{position:relative;padding-left:40px;margin-top:30px}
-.timeline::before{content:'';position:absolute;left:14px;top:0;bottom:0;width:3px;background:#003DA5}
-.timeline-item{position:relative;margin-bottom:28px;padding-left:30px}
-.timeline-item::before{content:'';position:absolute;left:-33px;top:6px;width:14px;height:14px;border-radius:50%;background:#003DA5;border:3px solid #f4f6f9}
-.timeline-item.year{font-weight:700;color:#E4002B;font-size:1.1em}
-.badge{display:inline-block;background:#E4002B;color:#fff;padding:3px 10px;border-radius:20px;font-size:.75em;margin-left:8px}
-.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:15px;margin-top:30px}
-.gallery-item{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.08)}
-.gallery-item svg{width:100%;display:block}
-table.specs{width:100%;border-collapse:collapse;margin-top:20px;border-radius:12px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.07)}
-table.specs th{background:#003DA5;color:#fff;padding:12px 16px;text-align:left}
-table.specs td{padding:10px 16px;border-bottom:1px solid #eee}
-table.specs tr:nth-child(even) td{background:#f9f9fb}
-.qr-section{text-align:center;padding:40px 20px}
-footer{background:#1a1a2e;color:#aaa;text-align:center;padding:25px;font-size:.85em}
-@media(max-width:700px){header h1{font-size:2em}.stat-bar{flex-direction:column}}
-.info-box{background:linear-gradient(135deg,#003DA5,#0066dd);color:#fff;padding:20px;border-radius:12px;margin:20px 0}
-.info-box h3{color:#ffcc00;margin-bottom:10px}
-.info-box ul{list-style:none;padding:0}
-.info-box li{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.2)}
-.info-box li:last-child{border:none}
-.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px;margin-top:20px}
-.stat-sm{background:#fff;padding:15px;border-radius:10px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-.stat-sm .num{font-size:1.8em;font-weight:800;color:#E4002B;display:block}
-.stat-sm .label{font-size:.8em;color:#666;margin-top:5px}
-.tech-list{list-style:none;padding:0}
-.tech-list li{padding:12px 15px;margin-bottom:10px;background:#fff;border-radius:8px;border-left:4px solid #003DA5;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-.career-section{background:linear-gradient(135deg,#1a1a2e,#16213e);color:#fff;padding:30px;border-radius:12px;margin:20px 0}
-.career-section h3{color:#ffcc00;margin-bottom:15px}
-.career-section ul{list-style:none;padding:0}
-.career-section li{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.2)}
-.career-section li:last-child{border:none}
-.career-section a{color:#ffcc00;text-decoration:none}
-.career-section a:hover{text-decoration:underline}
-</style>
+<title>КАМАЗ — ПАО «Автомобильный Камский завод» | Набережные Челны</title>
+<meta name="description" content="Официальная информационная страница о ПАО «КАМАЗ»: история, показатели, продукция, производство, экспорт и карьера. Набережные Челны, Республика Татарстан.">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-<header class="hero">
-<div style="max-width:900px;margin:0 auto">
-<img src="img/logo.jpg" alt="КАМАЗ логотип" style="width:180px;margin-bottom:15px">
-<h1>ПАО «КАМАЗ»</h1>
-<p style="font-size:1.3em;opacity:.85;margin-top:10px">Крупнейший российский производитель грузовых автомобилей<br>г. Набережные Челны, Республика Татарстан</p>
-</div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="img/logo.jpg" alt="Логотип КАМАЗ">
+      <span class="brand-text"><b>ПАО «КАМАЗ»</b><small>Набережные Челны</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Основное меню">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="history.html">История</a></li>
+        <li><a href="products.html">Продукция</a></li>
+        <li><a href="production.html">Производство</a></li>
+        <li><a href="export.html">Экспорт</a></li>
+        <li><a href="career.html">Карьера</a></li>
+      </ul>
+    </nav>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Открыть меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </header>
 
-<section id="about">
-<div class="container">
-<h2>О заводе <span class="badge">Основан в 1976 г.</span></h2>
-<p>ПАО&nbsp;«Автомобильный Камский завод» (сокр.&nbsp;КАМАЗ) — крупнейший в России и один из крупнейших в Европе производителей тяжёлых грузовых автомобилей, автобусов и дизельных двигателей. Завод расположен в городе Набережные Челны на берегу реки Казанка в Республике Татарстан.</p>
-<p>Сегодня КАМАЗ выпускает более 20 модельных рядов: бортовые грузовики, седельные тягачи, самосвалы, спецтехнику для строительства и коммунального хозяйства, а также военные автомобили и автобусы. Предприятие входит в число ведущих мировых производителей коммерческого транспорта.</p>
-<div class="card-grid">
-<div class="card"><img src="img/plant-aerial.svg" alt="Вид завода"><div class="card-body"><h3>Заводская территория</h3><p>Производственные площади КАМАЗ превышают 10 млн м², объединяющих сборочные цеха, литейный, кузнечный, сварочный участки, испытательные полигоны и научно-исследовательский центр.</p></div></div>
-<div class="card"><img src="img/assembly-line.svg" alt="Конвейер"><div class="card-body"><h3>Сборочная линия</h3><p>Гибкая конвейерная система позволяет выпускать до 75 000 грузовиков и свыше 5 000 автобусов ежегодно, адаптируясь под рыночные запросы.</p></div></div>
-<div class="card"><img src="img/engine.svg" alt="Двигатели"><div class="card-body"><h3>Дизельные двигатели</h3><p>Камские дизели марки Д-5 развивают мощность от 210 до 560 л.с., соответствуют стандарту Евро-5 и оснащены системой Common Rail.</p></div></div>
+<div class="menu-overlay" id="site-menu">
+  <button class="menu-close" type="button" aria-label="Закрыть меню">&times;</button>
+  <nav class="menu-nav" aria-label="Меню сайта">
+    <ul>
+      <li><a href="index.html"><span class="num">01</span>Главная</a></li>
+      <li><a href="history.html"><span class="num">02</span>История</a></li>
+      <li><a href="products.html"><span class="num">03</span>Продукция</a></li>
+      <li><a href="production.html"><span class="num">04</span>Производство</a></li>
+      <li><a href="export.html"><span class="num">05</span>Экспорт и экология</a></li>
+      <li><a href="career.html"><span class="num">06</span>Карьера и город</a></li>
+    </ul>
+    <p class="menu-note">ПАО «КАМАЗ» · Набережные Челны, Республика Татарстан</p>
+  </nav>
 </div>
-</div>
+
+<section class="hero">
+  <div class="logo-chip"><img src="img/logo.jpg" alt="Логотип КАМАЗ"></div>
+  <h1>ПАО «КАМАЗ»</h1>
+  <p class="lead">Крупнейший в России производитель тяжёлых грузовых автомобилей, дизельных двигателей и автобусов. С 1976 года завод собрал более 2,5 миллионов грузовиков.</p>
+  <span class="place">Набережные Челны, Республика Татарстан · основан в 1969 году</span>
 </section>
 
-<section id="stats">
-<div class="container">
-<h2>Показатели предприятия</h2>
-<div class="stats-grid">
-<div class="stat-sm"><span class="num">~117 тыс.</span><div class="label">грузовиков выпущено за историю завода</div></div>
-<div class="stat-sm"><span class="num">40 000+</span><div class="label">сотрудников на производстве</div></div>
-<div class="stat-sm"><span class="num">100+</span><div class="label">стран-партнёров по экспорту</div></div>
-<div class="stat-sm"><span class="num">~80 000</span><div class="label">автобусов произведено</div></div>
-<div class="stat-sm"><span class="num">10 млн м²</span><div class="label">производственных площадей</div></div>
-<div class="stat-sm"><span class="num">5 000+</span><div class="label">моделей и модификаций</div></div>
-</div>
-</div>
+<section class="section" id="about">
+  <div class="container">
+    <h2>О заводе <span class="badge">Первый грузовик — 1976</span></h2>
+    <p class="sub">ПАО «Автомобильный Камский завод» — градообразующее предприятие Набережных Челнов и один из крупнейших производителей коммерческого транспорта в Европе.</p>
+    <p>Строительство завода началось в 1969 году, а 16 февраля 1976 года с конвейера сошёл первый бортовой грузовик КамАЗ-5320. Сегодня КАМАЗ выпускает бортовые машины и самосвалы, седельные тягачи, спецтехнику для строительства и коммунального хозяйства, военные автомобили, автобусы и электробусы, а также дизельные двигатели собственного производства.</p>
+    <div class="card-grid">
+      <div class="card">
+        <div class="media"><img src="img/history-1981.jpg" alt="Промышленная площадка КАМАЗ, 1981 год" loading="lazy"></div>
+        <div class="card-body">
+          <h3>История и масштаб</h3>
+          <p>Более 2,5 млн грузовиков и свыше 3 млн двигателей, собранных с 1976 года. Промышленная площадка — около 6,5 тысяч гектаров.</p>
+          <a class="card-link" href="history.html">История завода</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="media"><img src="img/truck-65115.jpg" alt="Самосвал КамАЗ-65115" loading="lazy"></div>
+        <div class="card-body">
+          <h3>Грузовая линейка</h3>
+          <p>От среднетоннажных машин до магистральных тягачей: 65115, 6520, 5490, 4308, 65225 и другие модели.</p>
+          <a class="card-link" href="products.html">Вся продукция</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="media"><img src="img/bus-52222.jpg" alt="Электробус КамАЗ-52222" loading="lazy"></div>
+        <div class="card-body">
+          <h3>Городской транспорт</h3>
+          <p>Автобусы и электробусы: серийный низкопольный КамАЗ-6282 выпускается с 2018 года для городских маршрутов.</p>
+          <a class="card-link" href="products.html">Автобусы и двигатели</a>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section id="history">
-<div class="container">
-<h2>История создания</h2>
-<p>Строительство Камского автомобильного завода началось по Постановлению ЦК КПСС и Совета Министров СССР в 1969 году. Проект задумывался как один из самых масштабных индустриальных объектов страны.</p>
-<div class="timeline">
-<div class="timeline-item"><span class="year">1969</span><p>Принято Постановление о строительстве КАМАЗ — колоссального промышленного проекта площадью более 10 млн м².</p></div>
-<div class="timeline-item"><span class="year">1970</span><p>Подписан контракт с Daimler-Benz на поставку оборудования, обучение специалистов и разработку новых моделей грузовиков.</p></div>
-<div class="timeline-item"><span class="year">1976</span><p>Первый грузовик КАМАЗ-5320 сошёл с конвейера 16 февраля. Начат серийный выпуск тяжёлых трёхосных самосвалов и бортовых машин.</p></div>
-<div class="timeline-item"><span class="year">1978</span><p>Запущен выпуск автобусов НАЗ (Набережночелнинский автобусный завод), ставших основой модели ЛиАЗ-5256.</p></div>
-<div class="timeline-item"><span class="year">1980-е</span><p>КАМАЗ стал флагманом советского автостроя. Экипажи КАМАЗ неоднократно побеждали на ралли-рейде Paris-Dakar (1987, 1988, 1989, 1990).</p></div>
-<div class="timeline-item"><span class="year">1990-е</span><p>Реорганизация предприятия, создание акционерного общества КАМАЗ, начало работы с иностранными партнёрами.</p></div>
-<div class="timeline-item"><span class="year">2000-е</span><p>Программа модернизации: новые кузова К3 (Next), внедрение систем ABS, евро-сцепления, обновление платформы.</p></div>
-<div class="timeline-item"><span class="year">2013</span><p>Выпуск первого КАМАЗ Next — нового семейства грузовиков с современными кабинами, улучшенной эргономикой и европейскими стандартами безопасности.</p></div>
-<div class="timeline-item"><span class="year">2018</span><p>Запущена программа импортозамещения: замена импортных компонентов отечественными аналогами.</p></div>
-<div class="timeline-item"><span class="year">2020-е</span><p>Разработка электробуса «Эконом Е1», газомоторной техники, центра цифрового производства и программы устойчивого развития.</p></div>
-</div>
-</div>
+<section class="section alt" id="stats">
+  <div class="container">
+    <h2>Показатели предприятия</h2>
+    <p class="sub">Данные по итогам 2025 года (годовой отчёт ПАО «КАМАЗ», официальный сайт kamaz.ru).</p>
+    <div class="stats-grid">
+      <div class="stat"><span class="num">2,5 млн+</span><span class="label">грузовиков выпущено с 1976 года</span></div>
+      <div class="stat"><span class="num">~31 тыс.</span><span class="label">сотрудников в группе компаний</span></div>
+      <div class="stat"><span class="num">50+</span><span class="label">стран поставок продукции</span></div>
+      <div class="stat"><span class="num">~30–33%</span><span class="label">рынка тяжёлых грузовиков РФ (2025)</span></div>
+      <div class="stat"><span class="num">150 тыс.</span><span class="label">автомобилей в год — проектная мощность</span></div>
+      <div class="stat"><span class="num">6,5 тыс. га</span><span class="label">площадь промышленной площадки</span></div>
+    </div>
+  </div>
 </section>
 
-<section id="products">
-<div class="container">
-<h2>Продукция завода</h2>
-<table class="specs">
-<tr><th>Семейство</th><th>Тип</th><th>Грузоподъёмность</th><th>Применение</th></tr>
-<tr><td>КамАЗ-65115</td><td>Бортовой грузовик</td><td>до 15 т</td><td>Городские и магистральные перевозки</td></tr>
-<tr><td>КамАЗ-6520</td><td>Тяжёлый самосвал</td><td>до 25 т</td><td>Карьеры, дорожное строительство</td></tr>
-<tr><td>КамАЗ-5490</td><td>Седельный тягач</td><td>до 20 т (прицеп)</td><td>Магистральные фургоны, рефрижераторы</td></tr>
-<tr><td>КамАЗ-4308</td><td>Среднетоннажный</td><td>до 9 т</td><td>Коммунальная и муниципальная служба</td></tr>
-<tr><td>КамАЗ-65225</td><td>Самосвал 8х4</td><td>до 30 т</td><td>Транспорт сыпучих грузов</td></tr>
-<tr><td>КамАЗ-Econom E1</td><td>Электробус</td><td>—</td><td>Городской транспорт (нулевые выбросы)</td></tr>
-<tr><td>ЛиАЗ-5292</td><td>Автобус сочленённый</td><td>до 250 чел.</td><td>Магистральные маршруты</td></tr>
-<tr><td>КамАЗ-5350</td><td>Армейский вездеход</td><td>до 9 т</td><td>Военная техника, бездорожье</td></tr>
-</table>
-<div class="info-box" style="margin-top:30px">
-<h3>🏆 Лидеры рынка</h3>
-<ul>
-<li><strong>КАМАЗ-65115</strong> — самый продаваемый грузовой автомобиль в России (более 30% рынка)</li>
-<li><strong>КАМАЗ-6520</strong> — лидер среди карьерных самосвалов (до 25 т)</li>
-<li><strong>КАМАЗ-5490</strong> — лучший седельный тягач для магистральных перевозок</li>
-<li><strong>Электробус «Эконом Е1»</strong> — первый полностью российский электробус (2020)</li>
-</ul>
-</div>
-</div>
+<section class="section" id="history">
+  <div class="container">
+    <h2>История — кратко</h2>
+    <div class="timeline">
+      <div class="tl-item"><span class="year">1969</span><p>14 августа принято постановление о строительстве КАМАЗ, 13 декабря забит первый ковш. Место стройки — берег реки Кама рядом с посёлком Бетки.</p></div>
+      <div class="tl-item"><span class="year">1976</span><p>16 февраля с конвейера сошёл первый грузовик КамАЗ-5320. 29 декабря сдана первая очередь завода.</p></div>
+      <div class="tl-item"><span class="year">1996</span><p>Экипаж «КАМАЗ-мастера» одержал первую победу на ралли-рейде «Дакар». Сегодня в активе команды 19 побед.</p></div>
+      <div class="tl-item"><span class="year">2013</span><p>Представлено семейство грузовиков КАМАЗ Next с современными кабинами — начало нового поколения машин завода.</p></div>
+    </div>
+    <p style="margin-top:22px"><a class="btn blue" href="history.html">Вся история КАМАЗ</a></p>
+  </div>
 </section>
 
-<section id="gallery">
-<div class="container">
-<h2>Производственный комплекс</h2>
-<div class="gallery">
-<figure class="gallery-item"><svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
-<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#87CEEB"/><stop offset="100%" stop-color="#c3dff0"/></linearGradient></defs>
-<rect width="400" height="260" fill="url(#sky)"/>
-<rect x="40" y="110" width="280" height="80" fill="#8fa8c0" rx="2"/>
-<rect x="40" y="110" width="280" height="8" fill="#5a7898"/>
-<rect x="160" y="85" width="40" height="25" fill="#d4dce8" stroke="#8fa8c0"/>
-<circle cx="180" cy="95" r="5" fill="#ffcc00"/>
-<rect x="100" y="60" width="14" height="50" fill="#7a8a9a"/>
-<ellipse cx="107" cy="55" rx="10" ry="6" fill="#c0c0c0"/>
-<rect x="250" y="50" width="14" height="60" fill="#7a8a9a"/>
-<ellipse cx="257" cy="45" rx="10" ry="6" fill="#c0c0c0"/>
-<rect x="60" y="130" width="22" height="22" fill="#ffeaa7" rx="2"/>
-<rect x="95" y="130" width="22" height="22" fill="#ffeaa7" rx="2"/>
-<rect x="130" y="130" width="22" height="22" fill="#a3daff" rx="2"/>
-<rect x="180" y="130" width="22" height="22" fill="#a3daff" rx="2"/>
-<rect x="215" y="130" width="22" height="22" fill="#ffeaa7" rx="2"/>
-<rect x="250" y="130" width="22" height="22" fill="#ffeaa7" rx="2"/>
-<rect x="285" y="130" width="22" height="22" fill="#a3daff" rx="2"/>
-<rect x="0" y="190" width="400" height="70" fill="#5cb85c"/>
-<text x="200" y="235" text-anchor="middle" font-size="13" fill="#333" font-weight="bold">Главный производственный корпус КАМАЗ</text>
-</svg>
-<figcaption>Главный корпус — кузовной и покрасочный цех</figcaption></figure>
-
-<figure class="gallery-item"><svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
-<rect width="400" height="260" fill="#f0f0f0"/>
-<rect x="20" y="80" width="360" height="100" fill="#e8e8e8" rx="4"/>
-<line x1="20" y1="180" x2="380" y2="180" stroke="#999" stroke-width="2" stroke-dasharray="10,5"/>
-<g transform="translate(50,60)"><rect x="0" y="0" width="35" height="20" fill="#003DA5" rx="2"/><rect x="35" y="-8" width="22" height="28" fill="#003DA5" rx="3"/><circle cx="8" cy="21" r="5" fill="#333"/><circle cx="22" cy="21" r="5" fill="#333"/><circle cx="48" cy="21" r="5" fill="#333"/><circle cx="55" cy="21" r="5" fill="#333"/></g>
-<g transform="translate(130,60)"><rect x="0" y="0" width="35" height="20" fill="#003DA5" rx="2"/><rect x="35" y="-8" width="22" height="28" fill="#003DA5" rx="3"/><circle cx="8" cy="21" r="5" fill="#333"/><circle cx="22" cy="21" r="5" fill="#333"/><circle cx="48" cy="21" r="5" fill="#333"/><circle cx="55" cy="21" r="5" fill="#333"/></g>
-<g transform="translate(210,60)"><rect x="0" y="0" width="35" height="20" fill="#003DA5" rx="2"/><rect x="35" y="-8" width="22" height="28" fill="#003DA5" rx="3"/><circle cx="8" cy="21" r="5" fill="#333"/><circle cx="22" cy="21" r="5" fill="#333"/><circle cx="48" cy="21" r="5" fill="#333"/><circle cx="55" cy="21" r="5" fill="#333"/></g>
-<text x="200" y="40" text-anchor="middle" font-size="13" fill="#333" font-weight="bold">Сборочная линия № 10 — монтаж грузовых кабин</text>
-<text x="200" y="220" text-anchor="middle" font-size="11" fill="#666">Автоматизированные роботизированные комплексы сварки</text>
-</svg>
-<figcaption>Сборочный конвейер — установка кабин и шасси</figcaption></figure>
-
-<figure class="gallery-item"><svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
-<defs><linearGradient id="eng" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2c3e50"/><stop offset="100%" stop-color="#34495e"/></linearGradient></defs>
-<rect width="400" height="260" fill="#ecf0f1"/>
-<rect x="120" y="60" width="160" height="130" rx="8" fill="url(#eng)" stroke="#555" stroke-width="2"/>
-<rect x="130" y="70" width="140" height="50" rx="4" fill="#34495e"/>
-<rect x="140" y="80" width="20" height="20" rx="2" fill="#e74c3c"/>
-<rect x="170" y="80" width="20" height="20" rx="2" fill="#3498db"/>
-<rect x="200" y="80" width="20" height="20" rx="2" fill="#f39c12"/>
-<rect x="230" y="80" width="20" height="20" rx="2" fill="#2ecc71"/>
-<rect x="150" y="40" width="8" height="30" fill="#777" rx="2"/>
-<rect x="200" y="35" width="8" height="35" fill="#777" rx="2"/>
-<rect x="245" y="40" width="8" height="30" fill="#777" rx="2"/>
-<ellipse cx="154" cy="38" rx="6" ry="4" fill="#aaa"/>
-<ellipse cx="204" cy="33" rx="6" ry="4" fill="#aaa"/>
-<ellipse cx="249" cy="38" rx="6" ry="4" fill="#aaa"/>
-<text x="200" y="145" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">КАМАЗ Д-5</text>
-<text x="200" y="165" text-anchor="middle" font-size="11" fill="#bbb">V8 / 11.76 л / Turbo</text>
-<text x="200" y="230" text-anchor="middle" font-size="12" fill="#333" font-weight="bold">D-5A — восьмицилиндровый турбодизель</text>
-<text x="200" y="250" text-anchor="middle" font-size="10" fill="#666">Мощность до 560 л.с. • Евро-5 • Common Rail</text>
-</svg>
-<figcaption>Двигатель D-5A — семейный силовой агрегат КАМАЗ</figcaption></figure>
-
-<figure class="gallery-item"><svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
-<defs><linearGradient id="map" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#eaf6ff"/><stop offset="100%" stop-color="#cde8f7"/></linearGradient></defs>
-<rect width="400" height="260" fill="url(#map)"/>
-<path d="M 50,180 Q 80,150 120,130 Q 180,100 220,95 Q 280,85 330,100 Q 370,115 380,140 L 380,180 Q 350,200 300,210 Q 250,220 200,210 Q 150,200 100,200 Z" fill="#b8d4e8" stroke="#8ab8d8"/>
-<circle cx="175" cy="155" r="8" fill="#E4002B"/><circle cx="175" cy="155" r="4" fill="#fff"/>
-<text x="175" y="145" text-anchor="middle" font-size="10" fill="#333" font-weight="bold">Казанка</text>
-<path d="M 160,130 Q 175,155 190,170 Q 210,185 230,195" fill="none" stroke="#5dade2" stroke-width="3"/>
-<circle cx="130" cy="142" r="3" fill="#555"/>
-<text x="130" y="140" text-anchor="middle" font-size="9" fill="#555">Москва</text>
-<text x="175" y="155" text-anchor="middle" font-size="10" fill="#E4002B" font-weight="bold">★ Челны</text>
-<circle cx="300" cy="130" r="3" fill="#555"/>
-<text x="300" y="125" text-anchor="middle" font-size="9" fill="#555">Екатеринбург</text>
-<text x="200" y="240" text-anchor="middle" font-size="11" fill="#333" font-weight="bold">Расположение завода КАМАЗ</text>
-<text x="200" y="258" text-anchor="middle" font-size="9" fill="#666">Республика Татарстан, г. Набережные Челны</text>
-</svg>
-<figcaption>Географическое положение — правобережье р. Казанка</figcaption></figure>
-
-<figure class="gallery-item"><svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
-<rect width="400" height="260" fill="#f9f9f9"/>
-<rect x="60" y="70" width="280" height="100" rx="12" fill="#2ecc71" opacity=".85"/>
-<rect x="80" y="80" width="240" height="35" rx="6" fill="#a8e6cf"/>
-<rect x="80" y="120" width="60" height="35" rx="6" fill="#a8e6cf"/>
-<rect x="150" y="120" width="60" height="35" rx="6" fill="#a8e6cf"/>
-<rect x="220" y="120" width="60" height="35" rx="6" fill="#a8e6cf"/>
-<circle cx="110" cy="185" r="16" fill="#333"/><circle cx="110" cy="185" r="8" fill="#666"/>
-<circle cx="300" cy="185" r="16" fill="#333"/><circle cx="300" cy="185" r="8" fill="#666"/>
-<path d="M 200,100 L 215,125 L 205,125 L 220,150 L 195,120 L 208,120 Z" fill="#ffcc00" opacity=".8"/>
-<rect x="30" y="130" width="25" height="15" rx="2" fill="#fff" stroke="#333"/>
-<rect x="33" y="132" width="18" height="11" rx="1" fill="#2ecc71"/>
-<text x="200" y="210" text-anchor="middle" font-size="12" fill="#333" font-weight="bold">КамАЗ-Эконом Е1 — электробус</text>
-<text x="200" y="230" text-anchor="middle" font-size="10" fill="#666">Запас хода: 240 км • Ёмкость: 480 кВт•ч</text>
-<text x="200" y="248" text-anchor="middle" font-size="10" fill="#666">Нулевые выхлопы • Низкопольная платформа</text>
-</svg>
-<figcaption>Новая продукция — электробус «Эконом Е1»</figcaption></figure>
-
-<figure class="gallery-item"><svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
-<defs><linearGradient id="truck" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#003DA5"/><stop offset="100%" stop-color="#0055dd"/></linearGradient></defs>
-<rect width="400" height="260" fill="#f0f4f8"/>
-<rect x="60" y="100" width="160" height="70" rx="4" fill="url(#truck)"/>
-<rect x="220" y="85" width="65" height="85" rx="6" fill="url(#truck)"/>
-<rect x="228" y="95" width="50" height="30" rx="4" fill="#cce5ff"/>
-<rect x="228" y="130" width="22" height="15" rx="2" fill="#cce5ff"/>
-<rect x="255" y="130" width="22" height="15" rx="2" fill="#cce5ff"/>
-<rect x="275" y="55" width="6" height="30" fill="#888" rx="2"/>
-<circle cx="90" cy="180" r="18" fill="#333"/><circle cx="90" cy="180" r="10" fill="#555"/>
-<circle cx="145" cy="180" r="18" fill="#333"/><circle cx="145" cy="180" r="10" fill="#555"/>
-<circle cx="260" cy="180" r="18" fill="#333"/><circle cx="260" cy="180" r="10" fill="#555"/>
-<circle cx="290" cy="180" r="18" fill="#333"/><circle cx="290" cy="180" r="10" fill="#555"/>
-<text x="140" y="145" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">КАМАЗ</text>
-<text x="200" y="220" text-anchor="middle" font-size="12" fill="#333" font-weight="bold">КамАЗ-65115 — флагман грузовой линии</text>
-<text x="200" y="240" text-anchor="middle" font-size="10" fill="#666">Грузоподъёмность: 15 т • Шасси 6×4</text>
-</svg>
-<figcaption>Типичный представитель — КАМАЗ 65115</figcaption></figure>
-</div>
-</div>
+<section class="section alt" id="products">
+  <div class="container">
+    <h2>Продукция</h2>
+    <p class="sub">Ключевые модели, которые определяют ассортимент завода.</p>
+    <div class="card-grid">
+      <div class="card">
+        <div class="media"><img src="img/truck-65115.jpg" alt="КамАЗ-65115" loading="lazy"></div>
+        <div class="card-body">
+          <h3>КамАЗ-65115</h3>
+          <p>Самосвал 6×4 грузоподъёмностью 15 т. Стабильный лидер продаж в модельных рейтингах Автостата.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="media"><img src="img/truck-5490.jpg" alt="КамАЗ-5490" loading="lazy"></div>
+        <div class="card-body">
+          <h3>КамАЗ-5490</h3>
+          <p>Седельный тягач 4×2 для магистральных перевозок. Существует версия на сжиженном природном газе (СПГ/LNG).</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="media"><img src="img/bus-52222.jpg" alt="Электробус КамАЗ" loading="lazy"></div>
+        <div class="card-body">
+          <h3>КамАЗ-6282</h3>
+          <p>Низкопольный электробус длиной 12,4 м: серийный выпуск с 2018 года, запас хода около 275 км.</p>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top:24px"><a class="btn" href="products.html">Все модели и двигатели</a></p>
+  </div>
 </section>
 
-<section id="tech">
-<div class="container">
-<h2>Технологии производства</h2>
-<ul class="tech-list">
-<li><strong>Роботизированная сварка</strong> — более 500 промышленных роботов KUKA и FANUC обеспечивают точность сборки до 0,5 мм</li>
-<li><strong>CAD/CAM/CAE-системы</strong> — трёхмерное проектирование деталей на базе Siemens NX и SolidWorks</li>
-<li><strong>Цифровой двойник</strong> — виртуальные модели производственных линий для отладки перед запуском</li>
-<li><strong>Модульные платформы</strong> — единая рамная база для 12+ модификаций грузовиков</li>
-<li><strong>ISO 9001 / ГОСТ Р ИСО 9001</strong> — многоступенчатый контроль каждой операции</li>
-<li><strong>Испытательные стенды</strong> — моторная испытательная станция, виброкамера, климатическая камера −60°C…+50°C</li>
-<li><strong>IIoT (Industrial IoT)</strong> — промышленный интернет вещей для мониторинга оборудования в реальном времени</li>
-<li><strong>Лазерная резка и гибка</strong> — высокоточное изготовление кузовных панелей</li>
-<li><strong>Автоматизированная покрасочная линия</strong> — экологически чистые порошковые краски</li>
-<li><strong>Система управления производством (MES)</strong> — автоматизированный учёт всех операций</li>
-</ul>
-</div>
+<section class="section" id="gallery">
+  <div class="container">
+    <h2>Фотогалерея</h2>
+    <p class="sub">Настоящие фотографии: город, река Кама, техника КАМАЗ.</p>
+    <div class="gallery">
+      <figure>
+        <div class="media"><img src="img/city.jpg" alt="Панорама Набережных Челнов" loading="lazy"></div>
+        <figcaption>Набережные Челны — город на реке Казанка</figcaption>
+      </figure>
+      <figure>
+        <div class="media"><img src="img/kama-river.jpg" alt="Река Кама" loading="lazy"></div>
+        <figcaption>Река Кама, на берегу которой стоит завод</figcaption>
+      </figure>
+      <figure>
+        <div class="media"><img src="img/kamaz-master.jpg" alt="Грузовик команды КАМАЗ-мастер" loading="lazy"></div>
+        <figcaption>Грузовик «КАМАЗ-мастер» — раллийная команда завода</figcaption>
+      </figure>
+      <figure>
+        <div class="media"><img src="img/dump-6520.jpg" alt="Самосвал КамАЗ-6520" loading="lazy"></div>
+        <figcaption>Самосвал КамАЗ-6520 — грузоподъёмность 20 т</figcaption>
+      </figure>
+      <figure>
+        <div class="media"><img src="img/truck-5320.jpg" alt="КамАЗ-5320" loading="lazy"></div>
+        <figcaption>КамАЗ-5320 — первая серийная модель завода (1976)</figcaption>
+      </figure>
+      <figure>
+        <div class="media"><img src="img/truck-4308.jpg" alt="КамАЗ-4308" loading="lazy"></div>
+        <figcaption>КамАЗ-4308 — среднетоннажный грузовик</figcaption>
+      </figure>
+    </div>
+  </div>
 </section>
 
-<section id="export">
-<div class="container">
-<h2>Экспорт и партнёрства</h2>
-<p>Продукция КАМАЗ поставляется более чем в 100 стран мира. Основные рынки сбыта:</p>
-<div class="stats-grid">
-<div class="stat-sm"><span class="num">100+</span><div class="label">стран экспорта</div></div>
-<div class="stat-sm"><span class="num">60%</span><div class="label">рынков СНГ и Балтии</div></div>
-<div class="stat-sm"><span class="num">25%</span><div class="label">рынков Ближнего Востока</div></div>
-<div class="stat-sm"><span class="num">15%</span><div class="label">рынков Африки</div></div>
-<div class="stat-sm"><span class="num">1000+</span><div class="label">дилеров в мире</div></div>
-</div>
-<div class="info-box" style="margin-top:20px">
-<h3>🌍 Ключевые рынки</h3>
-<ul>
-<li><strong>Россия</strong> — основной рынок (около 60% продаж)</li>
-<li><strong>Беларусь, Казахстан, Узбекистан</strong> — ключевые страны СНГ</li>
-<li><strong>Турция, ОАЭ, Саудовская Аравия</strong> — Ближний Восток</li>
-<li><strong>Нигерия, Алжир, Египет</strong> — Африка</li>
-<li><strong>Китай, Индия</strong> — Азия</li>
-</ul>
-</div>
-</div>
+<section class="section dark-section" id="cta">
+  <div class="container">
+    <h2>Экспорт, экология и карьера</h2>
+    <p class="sub">Продукция КАМАЗ поставляется более чем в 50 стран мира, а сам завод — крупнейший работодатель Набережных Челнов с численностью около 31 тысячи человек.</p>
+    <p style="margin-top:22px;display:flex;gap:14px;flex-wrap:wrap">
+      <a class="btn" href="export.html">Экспорт и экология</a>
+      <a class="btn ghost" href="career.html">Карьера и город</a>
+      <a class="btn ghost" href="production.html">Производство</a>
+    </p>
+  </div>
 </section>
 
-<section id="eco">
-<div class="container">
-<h2>Устойчивое развитие и экология</h2>
-<p>КАМАЗ активно работает над снижением экологического воздействия производства:</p>
-<ul class="tech-list">
-<li><strong>Электробус «Эконом Е1»</strong> — полностью электрический городской транспорт (0 выбросов CO₂)</li>
-<li><strong>Газомоторная техника</strong> — переход на природный газ (снижение выбросов на 20-30%)</li>
-<li><strong>Евро-5 двигатели</strong> — соответствие строгим экологическим стандартам</li>
-<li><strong>Переработка отходов</strong> — замкнутый цикл производства (98% отходов перерабатывается)</li>
-<li><strong>Энергосбережение</strong> — снижение энергопотребления на 15% за последние 5 лет</li>
-<li><strong>Зелёные технологии</strong> — использование солнечной энергии и ветрогенераторов</li>
-</ul>
-</div>
-</section>
-
-<section id="career" class="career-section">
-<div class="container">
-<h2>Карьера в КАМАЗ</h2>
-<p>КАМАЗ — один из крупнейших работодателей Татарстана. Мы предлагаем стабильную работу, конкурентную зарплату и возможности для профессионального роста.</p>
-<ul>
-<li><strong>🎓 Студентам и выпускникам</strong> — программы стажировок, молодёжные практики, стипендии</li>
-<li><strong>👷 Инженерам и техникам</strong> — 40 000+ рабочих мест, конкурентная зарплата, соцпакет</li>
-<li><strong>💻 IT-специалистам</strong> — развитие цифровых технологий, удалённая работа, обучение</li>
-<li><strong>🔧 Производственным рабочим</strong> — обучение на месте, повышение квалификации, бонусы</li>
-<li><a href="#">Подробнее о вакансиях →</a></li>
-</ul>
-</div>
-</section>
-
-<section id="ecosystem">
-<div class="container">
-<h2>Инфраструктура города</h2>
-<p>Завод является градообразующим предприятием Набережных Челнов — города с населением около 520 000 человек.</p>
-<div class="card-grid">
-<div class="card"><div class="card-body"><h3>🏫 Институт КАМАЗ</h3><p>Учебный центр подготовки инженеров, техников и рабочих по программам среднего и высшего профессионального образования.</p></div></div>
-<div class="card"><div class="card-body"><h3>🏟️ Стадион «Чемпион»</h3><p>Универсальный стадион на 22 250 зрителей — домашняя арена ФК «КАМАЗ».</p></div></div>
-<div class="card"><div class="card-body"><h3>🎓 КАМАЗ-Дастеж</h3><p>IT-школа и центр цифровых компетенций, готовящий программистов и инженеров данных.</p></div></div>
-</div>
-</div>
-</section>
-
-<footer>
-<p>© 2026 Информационная страница · ПАО «КАМАЗ» · г. Набережные Челны, Республика Татарстан</p>
-<p style="margin-top:5px;font-size:.75em;opacity:.6">Данный материал создан в ознакомительных целях · Все торговые марки принадлежат правообладателям</p>
+<footer class="site-footer">
+  <nav class="foot-nav" aria-label="Меню в подвале">
+    <a href="index.html">Главная</a>
+    <a href="history.html">История</a>
+    <a href="products.html">Продукция</a>
+    <a href="production.html">Производство</a>
+    <a href="export.html">Экспорт и экология</a>
+    <a href="career.html">Карьера и город</a>
+  </nav>
+  <p>© 2026 Информационная страница · ПАО «КАМАЗ» · г. Набережные Челны, Республика Татарстан</p>
+  <p class="fine">Материал создан в ознакомительных целях. Фотографии — Wikimedia Commons, лицензии указаны в CREDITS.md. Все торговые марки принадлежат правообладателям.</p>
 </footer>
 
+<script src="js/menu.js"></script>
 </body>
 </html>
